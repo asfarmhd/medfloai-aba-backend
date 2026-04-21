@@ -1,0 +1,37 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Django
+*.sqlite3
+*.db
+media/
+staticfiles/
+db.sqlite3.lock
+
+# Secrets
+.env
+*firebase-adminsdk*.json
+*.session.json
+
+# Discovery artifacts (may contain PHI)
+discovery/output/
+
+# Playwright
+playwright-report/
+*.har
+
+# Test caches
+.pytest_cache/
+
+# Logs
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+# Framework
+Django==4.2.20
+djangorestframework==3.15.2
+django-cors-headers==4.7.0
+
+# Database
+# psycopg v3 only — Django 4.2+ auto-detects it. Avoids psycopg2-binary wheel
+# build issues on Python 3.14. Main backend pins psycopg2-binary for parity
+# with its older deployment base; we don't need both here.
+psycopg[binary]>=3.2,<4
+
+# Auth / Security
+firebase-admin==6.7.0
+PyJWT==2.10.1
+cryptography==44.0.2
+certifi
+
+# Scraping
+playwright==1.58.0
+requests==2.32.3
+
+# Config / utils
+python-dotenv==1.1.0
+croniter>=2.0.0
+python-json-logger>=4.0.0
+
+# Server (prod)
+gunicorn>=23.0.0
+uvicorn[standard]>=0.22.0
+whitenoise==6.9.0
+
+# Testing
+pytest-django>=4.7
